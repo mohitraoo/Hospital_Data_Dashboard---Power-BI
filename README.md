@@ -1,4 +1,4 @@
-# Hospital_Data_Dashboard---Power-BI
+
 # Hospital Data Analysis Dashboard (Power BI)
 
 An interactive Power BI dashboard designed to track hospital operations, patient volume, department performance, and medical expenses across locations.
